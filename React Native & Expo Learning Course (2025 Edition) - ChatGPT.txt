@@ -15,25 +15,174 @@ Goal: **Build and deploy 3 mobile apps using Expo and React Native.**
 
 ### 🎯 Objectives:
 
-* Understand React Native fundamentals.
-* Set up your development environment.
-* Create your first mobile app.
+* Understand what React Native and Expo are.
+* Set up your local development environment correctly.
+* Learn the structure of an Expo project.
+* Create and run your first React Native app on your phone or emulator.
 
-### 🔹 Topics:
+---
 
-1. What is React Native?
-2. What is Expo and how it simplifies React Native?
-3. Installing Node.js, npm, Expo CLI.
-4. Running your first app with Expo Go.
+### 📘 Lesson 1: Introduction to React Native
 
-### 💻 Practice:
+**React Native** is a framework built by Facebook that lets you create mobile applications using JavaScript and React. It uses native components rather than web components, giving your app a native look and feel.
 
-* Create a new Expo app: `expo init HelloWorldApp`
-* Modify `App.js` to display your name and favorite color.
+**Key Features:**
+
+* One codebase for both Android and iOS.
+* Uses native UI components for fast performance.
+* Supported by a massive community and ecosystem.
+
+#### Example:
+
+```jsx
+import React from 'react';
+import { View, Text } from 'react-native';
+
+const App = () => {
+  return (
+    <View>
+      <Text>Hello, React Native!</Text>
+    </View>
+  );
+};
+
+export default App;
+```
+
+---
+
+### 📘 Lesson 2: What is Expo?
+
+Expo is a toolkit built around React Native to make development faster and easier. It handles a lot of native setup automatically so you can focus on building your app.
+
+**Why Use Expo?**
+
+* No need for Android Studio or Xcode initially.
+* Easy to test your app with the **Expo Go** app.
+* Comes with prebuilt APIs (Camera, Location, Notifications, etc.)
+
+#### Commands:
+
+```bash
+npm install -g expo-cli
+expo init HelloWorldApp
+cd HelloWorldApp
+expo start
+```
+
+Then, scan the QR code shown in the terminal using the Expo Go app on your mobile device.
+
+---
+
+### 📘 Lesson 3: Setting Up Your Environment
+
+**Step 1:** Install [Node.js](https://nodejs.org/) (LTS version).
+**Step 2:** Install Expo CLI globally:
+
+```bash
+npm install -g expo-cli
+```
+
+**Step 3:** Create your first project:
+
+```bash
+expo init HelloWorldApp
+```
+
+Choose the **blank (TypeScript or JavaScript)** template.
+
+**Step 4:** Start the app:
+
+```bash
+cd HelloWorldApp
+expo start
+```
+
+This command opens a browser window with the Expo developer tools. Scan the QR code using **Expo Go**.
+
+---
+
+### 📘 Lesson 4: Understanding Project Structure
+
+When you open your Expo project, you’ll see these files:
+
+* **App.js** – The main entry point of your app.
+* **package.json** – Lists dependencies and scripts.
+* **node_modules/** – Contains all installed packages.
+* **assets/** – Stores images, fonts, and other media.
+
+#### Example: Modifying `App.js`
+
+```jsx
+import React from 'react';
+import { View, Text, StyleSheet } from 'react-native';
+
+export default function App() {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.text}>Hello, Ibrahim! Welcome to React Native 🚀</Text>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: '#f5f5f5',
+  },
+  text: {
+    fontSize: 20,
+    color: '#007AFF',
+  },
+});
+```
+
+---
+
+### 💻 Practice Exercise:
+
+1. Create a new Expo project.
+2. Modify `App.js` to display your name and favorite color.
+3. Change background color using inline or StyleSheet styling.
+
+---
 
 ### 🧠 Assignment:
 
-* Add a button that toggles between light and dark mode.
+Build a **Theme Toggle App**:
+
+* Add a button labeled **Toggle Theme**.
+* When pressed, the app should switch between **light mode** and **dark mode**.
+
+#### Hint:
+
+Use `useState` to toggle background color:
+
+```jsx
+const [darkMode, setDarkMode] = useState(false);
+
+<View style={{ backgroundColor: darkMode ? '#000' : '#fff', flex: 1 }}>
+  <Button title="Toggle Theme" onPress={() => setDarkMode(!darkMode)} />
+</View>
+```
+
+---
+
+### 🧩 Challenge:
+
+Add a TextInput where the user can enter their name, and display it dynamically below with a greeting.
+
+---
+
+### ✅ Outcome:
+
+By the end of Week 1, you’ll have:
+
+* Installed and configured Expo successfully.
+* Understood how a React Native project is structured.
+* Built your first simple React Native app and previewed it on a real device.
 
 ---
 
