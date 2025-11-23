@@ -1,0 +1,12 @@
+Opening and previewing a .md (Markdown) file in VS Code can be done in several ways:
+1. Opening the file:
+From the Explorer: Navigate to the .md file in the VS Code Explorer pane on the left, and click on it. This will open the file in the editor.
+Using Quick Open: Press Ctrl+P (Windows/Linux) or Cmd+P (macOS), then type the name of the .md file and select it from the list.
+From the terminal: If you are in the directory containing the .md file in your terminal, type code filename.md and press Enter.
+2. Previewing the Markdown:
+Once the .md file is open in the editor, you can preview its rendered output:
+Keyboard Shortcut: Press Ctrl+Shift+V (Windows/Linux) or Shift+Cmd+V (macOS) to open a preview in a new tab.
+Side-by-Side Preview: Press Ctrl+K V (Windows/Linux) or Cmd+K V (macOS) to open the preview alongside the editor, allowing you to see changes in real-time as you type.
+Right-Click Menu: Right-click on the .md file in the Explorer or on the open file tab, and select "Open Preview" or "Open Preview to the Side."
+Command Palette: Open the Command Palette (Ctrl+Shift+P or Cmd+Shift+P), type "Markdown: Open Preview" or "Markdown: Open Preview to the Side," and select the desired option.
+Note: VS Code has built-in Markdown support, so you do not need to install any extensions to open and preview .md files. However, extensions like "Markdown All in One" can enhance the Markdown editing experience with additional features and shortcuts.
